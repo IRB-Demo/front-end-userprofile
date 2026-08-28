@@ -59,12 +59,28 @@ npm install   # or: npm ci  (deterministic install from package-lock.json)
     ├── App.test.tsx          # Component test for the shell
     ├── index.css             # Global styles / design tokens
     ├── features/             # Feature-based modules
-    │   └── counter/          # Counter feature + its test
+    │   └── profile/          # Profile screen, field editors, phone editor + tests
     └── test/setup.ts         # Vitest setup (jest-dom matchers, cleanup)
 ```
 
 Code is organized by feature: each folder under `src/features` owns its UI,
 local state and tests. Shared/global concerns live at the `src` root.
+
+## Screens
+
+- **Profile** (`features/profile/ProfileScreen.tsx`) — lists Name, Phone number,
+  Email, Birthday and Postal code. Every row is a button; activating it opens
+  that field's editor.
+- **Phone number editor** (`features/profile/PhoneNumberEditor.tsx`) — country
+  calling code select, phone input with a clear button, on-screen numeric keypad,
+  and "Send via WhatsApp" / "Send via SMS" actions that stay disabled until at
+  least 7 digits are entered.
+- **Generic field editor** (`features/profile/FieldEditor.tsx`) — labelled input
+  plus Save for the remaining fields.
+
+Navigation is local component state in `App.tsx` (no router dependency yet).
+Closing or saving an editor returns to the profile and restores focus to the row
+that was edited.
 
 ## Testing
 
