@@ -1,0 +1,192 @@
+.screen {
+  max-width: 26rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2.5rem;
+}
+
+.screen-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.screen-header h1 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+.screen-description {
+  color: var(--muted);
+  text-align: center;
+}
+
+.field-list {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-radius: 1rem;
+  background-color: var(--surface);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 8%);
+  overflow: hidden;
+}
+
+.field-list li + li .field-row {
+  border-top: 1px solid var(--border);
+}
+
+.field-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 1rem;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  text-align: left;
+}
+
+.field-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.field-label {
+  font-weight: 600;
+}
+
+.field-value {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.field-chevron {
+  color: var(--muted);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.icon-button {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.phone-field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  padding: 0.5rem;
+  border: 1px solid var(--accent);
+  border-radius: 0.75rem;
+}
+
+.dial-code {
+  font: inherit;
+  padding: 0.5rem;
+  max-width: 7rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.phone-input-wrapper {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.phone-label {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.phone-input,
+.text-input {
+  font: inherit;
+  width: 100%;
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+}
+
+.text-input {
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background-color: var(--bg);
+}
+
+.phone-input:focus-visible,
+.text-input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.phone-hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.channel-actions,
+.field-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.pill-button {
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.pill-button-muted {
+  background-color: var(--surface);
+}
+
+.pill-button:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-top: 2rem;
+  padding: 1rem 0.5rem;
+  border-radius: 1rem;
+  background-color: var(--surface);
+}
+
+.keypad-key {
+  padding: 0.85rem 0;
+  font-size: 1.1rem;
+  background-color: var(--bg);
+}
+
+.keypad-spacer {
+  display: block;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
